@@ -1,0 +1,11 @@
+# Odhad nemovitosti Praha
+
+> Profesionální odhad nemovitostí v Praze zdarma do 24 hodin – tržní ocenění bytů, domů, pozemků a komerčních nemovitostí.
+
+Online realitní služba pro majitele nemovitostí v Praze a okolí. Nabízíme bezplatný odhad tržní ceny, prodej a zprostředkování nemovitostí ve všech pražských obvodech (Praha 1–22).
+
+## Pages
+
+- [Domů](/): Online kalkulačka odhadu nemovitosti, jak to funguje, lokality, reference, FAQ.
+- [Nemovitosti](/nemovitosti): Aktuální portfolio nemovitostí, které oceňujeme nebo prodáváme.
+- [Blog](/blog): Tipy, novinky a analýzy z pražského realitního trhu.

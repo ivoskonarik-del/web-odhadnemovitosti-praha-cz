@@ -1,0 +1,25 @@
+{
+  "name": "Odhad nemovitosti Praha",
+  "short_name": "OdhadPraha",
+  "description": "Profesionální odhad nemovitostí v Praze zdarma do 24 hodin.",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#0F1B3D",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "lang": "cs-CZ"
+}
